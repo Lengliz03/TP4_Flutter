@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "pizzaName": "Margherita",
+    "description": "Tomato sauce, mozzarella cheese, fresh basil",
+    "price": 8.99,
+    "imageUrl": ""
+  },
+  {
+    "id": 2,
+    "pizzaName": "Pepperoni",
+    "description": "Tomato sauce, mozzarella cheese, pepperoni",
+    "price": 10.99,
+    "imageUrl": ""
+  },
+  {
+    "id": 3,
+    "pizzaName": "Vegetariana",
+    "description": "Tomato sauce, mozzarella, peppers, mushrooms, olives",
+    "price": 9.99,
+    "imageUrl": ""
+  },
+  {
+    "id": 4,
+    "pizzaName": "Quattro Formaggi",
+    "description": "Mozzarella, gorgonzola, parmesan, goat cheese",
+    "price": 11.99,
+    "imageUrl": ""
+  }
+]
